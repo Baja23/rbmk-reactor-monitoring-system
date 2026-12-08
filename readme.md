@@ -81,12 +81,6 @@ An LSTM autoencoder learns to reconstruct sliding windows of normal reactor data
 └── model/                          # LSTM autoencoder: training and live inference
 ```
 
-## Authors
-
-| Author | Role |
-|---|---|
-| [@github-handle](https://github.com/github-handle) | [role] |
-| [@github-handle](https://github.com/github-handle) | [role] |
 
 ## License
 
